@@ -1,0 +1,13 @@
+.text{
+    background-color: pink;
+ }
+.container .btn button{
+    background-color: darkcyan;
+    border: none;
+    color: white;
+}
+
+.container .btn button:hover{
+    background-color: lightcoral;
+    transition: 0.7s;
+}
